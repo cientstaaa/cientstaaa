@@ -1,24 +1,53 @@
+# Olá! 👋 Eu sou o cientstaaa
 
-# Cientstaaa
+Desenvolvedor apaixonado por criar jogos e aprender novas tecnologias.
 
-um GameDev com o seu principal projeto sendo o VolleyBall Game
+---
 
-## 🛠 Skills
-Python, HTML, CSS, C...
+### 🚀 Sobre mim
 
+- 🎮 Criador do **[VolleyBound](https://github.com/cientstaaa/volleybound)** — jogo de vôlei 2D para PC e Android
+- 💻 Estudando desenvolvimento de software
+- 🌱 Sempre aprendendo algo novo
 
-## VolleyBall Game
+---
 
-Um jogo de volêi em python puro <br>
+### 🛠️ Tecnologias
 
-  <img src="https://github.com/cientstaaa/exercicio01/blob/main/ChatGPT%20Image%204%20de%20set.%20de%202026,%2010_01_01.png?raw=true" width="200"> <br>
-  
-# Scrennshots do VolleyBall Game: <br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-green?style=for-the-badge&logo=python&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-<img src="https://github.com/cientstaaa/exercicio01/blob/main/Captura%20de%20tela%202026-09-09%20201447.png?raw=true" width="400">
+---
 
-<img src="https://github.com/cientstaaa/exercicio01/blob/main/Captura%20de%20tela%202026-09-09%20201600.png?raw=true" width="400">
+### 🏐 Projeto Destaque
 
-<img src="https://github.com/cientstaaa/exercicio01/blob/main/Captura%20de%20tela%202026-09-09%20201533.png?raw=true" width="400">
+<a href="https://github.com/cientstaaa/volleybound">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=cientstaaa&repo=volleybound&theme=tokyonight" />
+</a>
 
-<img src="https://github.com/cientstaaa/exercicio01/blob/main/Captura%20de%20tela%202026-09-09%20201627.png?raw=true" width="400">
+**VolleyBound** — Jogo de vôlei 2D feito em Python/Pygame com versões para PC (Windows) e Android.
+
+🎮 [Baixar agora](https://github.com/cientstaaa/volleybound/releases/latest) | ⭐ Dê uma estrela se curtir!
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cientstaaa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cientstaaa&layout=compact&langs_count=7&theme=tokyonight"/>
+</div>
+
+---
+
+### 📫 Contato
+
+- GitHub: [@cientstaaa](https://github.com/cientstaaa)
+
+---
+
+⭐ *"A melhor forma de aprender é construindo."*
